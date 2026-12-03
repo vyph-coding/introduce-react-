@@ -10,7 +10,7 @@ export const profile = {
   taglineLine2: 'định hình tương lai bằng thiết kế.',
   bio: 'Sinh viên chuyên ngành Công nghệ Thông tin với niềm đam mê xây dựng giao diện web hiện đại và trải nghiệm người dùng mượt mà. Kết hợp nền tảng tư duy lập trình (HTML/CSS, JavaScript, React) cùng gu thẩm mỹ sáng tạo, mình luôn hướng tới những sản phẩm số trực quan, tối ưu hiệu năng và dễ sử dụng.',
   targetRole: 'Lập trình Web (Fullstack) & UI/UX',
-  phone: '0912 345 678',
+  phone: '0949356397',
   email: 'vyp0951@gmail.com',
   yearRange: '2024–2026',
   experiences: [
